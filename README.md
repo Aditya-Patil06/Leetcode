@@ -74,6 +74,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-Patil06/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Patil06/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Patil06/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Aditya-Patil06/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -681,4 +682,8 @@ This is a personal practice repository, but if you notice a bug or have a better
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aditya-Patil06/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-Patil06/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
