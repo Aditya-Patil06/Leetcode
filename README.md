@@ -76,6 +76,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aditya-Patil06/Leetcode/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/Aditya-Patil06/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Patil06/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Patil06/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -500,6 +501,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aditya-Patil06/Leetcode/tree/master/0002-add-two-numbers) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Aditya-Patil06/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Matrix
 |  |
@@ -697,4 +699,8 @@ This is a personal practice repository, but if you notice a bug or have a better
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Aditya-Patil06/Leetcode/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Aditya-Patil06/Leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
