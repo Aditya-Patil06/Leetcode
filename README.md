@@ -328,6 +328,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Aditya-Patil06/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Aditya-Patil06/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Aditya-Patil06/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-Patil06/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Minimax
 |  |
 | ------- |
@@ -347,6 +348,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 | [3364-minimum-positive-sum-subarray](https://github.com/Aditya-Patil06/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aditya-Patil06/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Aditya-Patil06/Leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-Patil06/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |
