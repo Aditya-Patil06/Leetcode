@@ -493,6 +493,7 @@ This is a personal practice repository, but if you notice a bug or have a better
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Aditya-Patil06/Leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Aditya-Patil06/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Patil06/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Aditya-Patil06/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -719,4 +720,8 @@ This is a personal practice repository, but if you notice a bug or have a better
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-Patil06/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aditya-Patil06/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
